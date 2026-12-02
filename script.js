@@ -5,6 +5,6 @@ function storeAccountDetails(){
     var inputEmail = document.getElementById("email");
     localStorage.setItem("email", inputEmail.value)
 
-    var passwordEmail = document.getElementById("password");
+    var inputPassword = document.getElementById("password");
     localStorage.setItem("password", inputPassword.value)
 }
